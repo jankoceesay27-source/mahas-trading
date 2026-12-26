@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="Buy and sell across The Gambia with Maha's Trading.">
+  <title>Maha's Trading | The Gambia Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">MAHA'S <span>TRADING</span></a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#sell">Sell</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag">THE GAMBIA MARKETPLACE</span>
+        <h1>Buy and sell across <span>The Gambia.</span></h1>
+        <p>Find what you need, message the seller, and pay with Wave.</p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn primary">Browse items</a>
+          <a href="#sell" class="btn secondary">Sell an item</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <h2>Explore Categories</h2>
+        <p>Discover products and services from across The Gambia.</p>
+      </div>
+
+      <div class="category-grid">
+
+        <button class="category-card" data-category="Electronics">
+          <span>📱</span>
+          <strong>Phones and electronics</strong>
+        </button>
+
+        <button class="category-card" data-category="Fashion">
+          <span>👕</span>
+          <strong>Clothes and fabrics</strong>
+        </button>
+
+        <button class="category-card" data-category="Food">
+          <span>🌽</span>
+          <strong>Food and farm produce</strong>
+        </button>
+
+        <button class="category-card" data-category="Home">
+          <span>🛋️</span>
+          <strong>Home and furniture</strong>
+        </button>
+
+        <button class="category-card" data-category="Vehicles">
+          <span>🚗</span>
+          <strong>Vehicles and parts</strong>
+        </button>
+
+        <button class="category-card" data-category="Building">
+          <span>🏗️</span>
+          <strong>Building materials</strong>
+        </button>
+
+        <button class="category-card" data-category="Beauty">
+          <span>✨</span>
+          <strong>Beauty and health</strong>
+        </button>
+
+        <button class="category-card" data-category="Services">
+          <span>🧰</span>
+          <strong>Services</strong>
+        </button>
+
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <h2>Latest Products</h2>
+        <p>Find what you're looking for.</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput"
+          placeholder="Search products...">
+        <button id="searchButton">Search</button>
+      </div>
+
+      <div id="productGrid" class="product-grid">
+        <p class="empty-message">Loading products...</p>
+      </div>
+    </section>
+
+    
+<section class="section sell-section" id="sell">
+  <div class="sell-box">
+    <h2>Sell on Maha's Trading</h2>
+    <p>List your product and reach customers across The Gambia.</p>
+
+    <form id="sellForm">
+
+      <label for="productName">Product name</label>
+      <input type="text" id="productName"
+        placeholder="e.g. Samsung Galaxy A15" required>
+
+      <label for="productPrice">Price (GMD)</label>
+      <input type="number" id="productPrice"
+        placeholder="Enter price in dalasi" min="1" required>
+
+      <label for="productCategory">Category</label>
+      <select id="productCategory" required>
+        <option value="">Choose a category</option>
+        <option value="Electronics">Phones and electronics</option>
+        <option value="Fashion">Clothes and fabrics</option>
+        <option value="Food">Food and farm produce</option>
+        <option value="Home">Home and furniture</option>
+        <option value="Vehicles">Vehicles and parts</option>
+        <option value="Building">Building materials</option>
+        <option value="Beauty">Beauty and health</option>
+        <option value="Services">Services</option>
+      </select>
+
+      <label for="productLocation">Your town</label>
+      <input type="text" id="productLocation"
+        placeholder="e.g. Brikama" required>
+
+      <label for="productDescription">Product description</label>
+      <textarea id="productDescription"
+        placeholder="Describe your product..." required></textarea>
+
+      <label for="sellerPhone">Contact number</label>
+      <input type="tel" id="sellerPhone"
+        placeholder="Your contact number" required>
+
+      <label for="productImage">Product photo</label>
+      <input type="file" id="productImage"
+        accept="image/*" required>
+<div id="imagePreview"></div>
+      <button type="submit" class="btn primary">
+        Submit Product
+      </button>
+
+    </>
+  </div>
+</section>
+
+
+    <section class="section payment-section" id="payment">
+      <div class="section-heading">
+        <h2>How to Pay with Wave</h2>
+        <p>Simple, direct payments between buyers and sellers.</p>
+      </div>
+
+      <div class="payment-steps">
+        <p>1. Message the seller and agree on a price in dalasi.</p>
+        <p>2. Meet in a safe, public place and check the item.</p>
+        <p>3. When you're happy, pay the seller with Wave.</p>
+        <p>4. The seller confirms the money has arrived before you leave.</p>
+      </div>
+
+      <div class="safety-box">
+        <h3>🛡️ Stay safe</h3>
+        <p>Never share your Wave PIN or any code sent to your phone.
+        Don't pay a deposit for something you haven't seen.
+        A screenshot isn't proof of payment. Sellers should check
+        their own Wave app.</p>
+      </div>
+    </section>
+
+    <section class="section selling-tips">
+      <div class="section-heading">
+        <h2>Selling Tips</h2>
+      </div>
+
+      <ul>
+        <li>Use a clear photo.</li>
+        <li>Give an honest description.</li>
+        <li>State your price and town.</li>
+        <li>Remove your listing once it's sold.</li>
+      </ul>
+    </section>
+
+<div id="productModal" class="product-modal">
+  <div class="product-modal-content">
+
+    <button id="closeModal" class="close-modal">×</button>
+
+    <div id="modalProductImage" class="modal-product-image"></div>
+
+    <div class="modal-product-info">
+      <h2 id="modalProductName"></h2>
+
+      <h3 id="modalProductPrice"></h3>
+
+      <p id="modalProductCategory"></p>
+
+      <p id="modalProductLocation"></p>
+
+      <p id="modalProductDescription"></p>
+
+      <a id="modalContactSeller"
+         class="btn primary"
+         href="#"
+         target="_blank"
+         rel="noopener">
+         Contact Seller on WhatsApp
+      </a>
+    </div>
+
+  </div>
+</div>
+
+  </main>
+
+  <footer>
+    <h3>MAHA'S <span>TRADING</span></h3>
+    <p>Connecting buyers and sellers across The Gambia.</p>
+    <p>Maha's Trading doesn't hold money or guarantee items.</p>
+    <p>© 2026 Maha's Trading. All rights reserved.</p>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
